@@ -148,6 +148,28 @@ def _load_wav_float32_mono(wav_path: str | Path) -> np.ndarray:
     return arr
 
 
+def _preload_cuda12_libs() -> None:
+    """Best-effort preload of pip-installed CUDA 12 cuBLAS/cuDNN for CTranslate2."""
+    import ctypes
+    import importlib.util
+
+    for pkg, libs in [
+        ("nvidia.cublas", ("libcublas.so.12", "libcublasLt.so.12")),
+        ("nvidia.cudnn", ("libcudnn_ops.so.9", "libcudnn_cnn.so.9", "libcudnn.so.9")),
+    ]:
+        spec = importlib.util.find_spec(pkg)
+        if not spec or not spec.submodule_search_locations:
+            continue
+        lib_dir = Path(spec.submodule_search_locations[0]) / "lib"
+        for lib_name in libs:
+            candidate = lib_dir / lib_name
+            if candidate.exists():
+                try:
+                    ctypes.CDLL(str(candidate), mode=ctypes.RTLD_GLOBAL)
+                except OSError:
+                    pass
+
+
 def transcribe_faster_whisper(
     wav_path: str | Path,
     model_size: str = "large-v3-turbo",
@@ -162,16 +184,31 @@ def transcribe_faster_whisper(
     run_device = device or ("cuda" if torch.cuda.is_available() else "cpu")
     compute_type = "float16" if run_device == "cuda" else "int8"
 
+    if run_device == "cuda":
+        _preload_cuda12_libs()
+
     # Pass a float32 numpy array directly to bypass PyAV decode_audio version mismatches
     audio_arr = _load_wav_float32_mono(wav_path)
-    model = WhisperModel(model_size, device=run_device, compute_type=compute_type)
-    segments, _ = model.transcribe(
-        audio_arr,
-        language=language,
-        beam_size=beam_size,
-        word_timestamps=True,
-        vad_filter=False,
-    )
+
+    def _run_transcribe(dev: str, ctype: str):
+        model = WhisperModel(model_size, device=dev, compute_type=ctype)
+        segs, _ = model.transcribe(
+            audio_arr,
+            language=language,
+            beam_size=beam_size,
+            word_timestamps=True,
+            vad_filter=False,
+        )
+        return list(segs)
+
+    try:
+        segments = _run_transcribe(run_device, compute_type)
+    except RuntimeError as exc:
+        if run_device == "cuda" and "libcublas" in str(exc):
+            print("CUDA 12 libcublas unavailable for CTranslate2; falling back to CPU int8...")
+            segments = _run_transcribe("cpu", "int8")
+        else:
+            raise
 
     words: List[WordToken] = []
     texts: List[str] = []
