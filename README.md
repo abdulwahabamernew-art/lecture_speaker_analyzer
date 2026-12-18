@@ -36,6 +36,17 @@
 - **دفتر Colab:** [`notebooks/phase2_asr_colab.ipynb`](notebooks/phase2_asr_colab.ipynb) (يستخدم بيانات عربية مفتوحة عبر البث المباشر من Hugging Face).
 - **أبرز نتيجة أولية:** حقق كل من `pyannote_excl` و`edu_spectral` تقديراً صحيحاً `k_pred = 2` (`DER ≈ 16.3%–16.8%`)، وانخفض `WER` بالتطبيع العربي من `74.7%` إلى `65.6%`، مع تطابق `cpWER` (`64.4%`) مع `WER` مما يؤكد دقة ربط الكلمات بالمتحدث الصحيح.
 
+### المرحلة ٣: تصنيف الدور الحواري وتحليل الحوار (`Role Classification & Analysis`) — مكتملة ومختبرة
+- **الوحدات:** `src/role_classifier.py` (تصنيف على مستوى المتحدث الكامل بأوضاع `temporal_only` و`text_only` و`multimodal_fused` مع `Accuracy` و`Macro-F1`)، `src/dialogue_analyzer.py` (استخراج نسب المشاركة، الأسئلة، وفقرات الشرح).
+- **دفتر Colab:** [`notebooks/phase3_roles_colab.ipynb`](notebooks/phase3_roles_colab.ipynb).
+
+### المرحلة ٤: الأداة الموحدة للتشغيل من الطرف إلى الطرف (`src/pipeline.py`)
+لتشغيل النظام كاملاً على أي ملف صوتي عربي (`16 kHz Mono WAV`):
+```bash
+python -m src.pipeline --audio path/to/audio.wav --output-dir results/run_01
+```
+يُنتج تلقائياً: `*.rttm`، `dialogue.json`، `dialogue.md`، `analysis_report.json`، و`analysis_report.md`.
+
 ## التحقق المحلي
 لتشغيل الاختبارات الوحدوية محلياً دون الحاجة إلى GPU أو إنترنت:
 ```powershell
