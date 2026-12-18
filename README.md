@@ -21,5 +21,22 @@
 - `src/`: الوحدات البرمجية القابلة لإعادة الاستخدام.
 - `experiments/`: إعدادات وتجارب المقارنة.
 - `results/`: النتائج والتقارير الصغيرة.
-- `docs/`: التوثيق والقرارات البحثية.
+- `docs/`: التوثيق والقرارات البحثية ([خطة المرحلة 1](docs/phase1_diarization_plan.md)، [خطة المرحلة 2](docs/phase2_asr_plan.md)).
 - `models/`: النماذج أو ملفاتها المرجعية عند الحاجة.
+
+## ما تم إنجازه حتى الآن
+
+### المرحلة ١: تجزئة المتحدثين (`Speaker Diarization`) — مكتملة ومختبرة على Colab
+- **الوحدات:** `src/rttm_utils.py` (قراءة/كتابة `RTTM` وحساب `DER` و`JER`)، `src/synthetic_mixer.py` (توليد 4 سيناريوهات مضبوطة مع توحيد الغرفة والضوضاء)، `src/edu_diarizer.py` (`Silero VAD` $\rightarrow$ نوافذ `1.5s` $\rightarrow$ `ECAPA-TDNN` $\rightarrow$ `AHC` / `Spectral Clustering`).
+- **دفتر Colab:** [`notebooks/phase1_diarization_colab.ipynb`](notebooks/phase1_diarization_colab.ipynb)
+- **أبرز نتيجة أولية:** حقق `edu_spectral` نسبة خلط متحدثين `0.00%–2.02%` في `S1` و`S2` و`S4` مع تقدير صحيح `K=2`، بينما كشف `S3_imbalanced` و`AHC` أثر اختلال الزمن وضبط عتبة التجميع.
+
+### المرحلة ٢: التفريغ العربي وربط الكلمات بالمتحدث (`ASR + Alignment`) — جاهزة للتشغيل على Colab
+- **الوحدات:** `src/arabic_norm.py` (تطبيع النص العربي وحساب `WER` و`CER` و`cpWER`)، `src/asr_align.py` (`Faster-Whisper` بتوقيت الكلمات + الربط الزمني + تصدير `JSON` و`Markdown`).
+- **دفتر Colab:** [`notebooks/phase2_asr_colab.ipynb`](notebooks/phase2_asr_colab.ipynb) (يستخدم بيانات عربية مفتوحة عبر البث المباشر من Hugging Face).
+
+## التحقق المحلي
+لتشغيل الاختبارات الوحدوية محلياً دون الحاجة إلى GPU أو إنترنت:
+```powershell
+python -m unittest discover -s tests -v
+```
