@@ -1,0 +1,16 @@
+<slide id="data_strategy">
+  <background color="background"/>
+  <image x="0" y="0" width="480" height="720" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/data-recording-a54c9106030f.jpg" fit="cover"/>
+  <text x="540" y="48" width="680" height="100" font="heading" size="34" color="primary" line-height="1.4"><strong>استراتيجية البيانات والخلط الاصطناعي (Synthetic Mixing)</strong></text>
+  <shape type="line" x="540" y="160" width="680" height="0" stroke="primary" stroke-width="2"/>
+  <text x="540" y="178" width="680" height="310" font="body" line-height="1.5">
+    <p size="21"><strong color="primary">بث مباشر (Streaming)</strong> — قراءة المقاطع من <span dir="ltr">Hugging Face</span> دون تنزيل المجموعة كاملة.</p>
+    <p size="21" space-before="12"><strong color="primary">قص الصمت وتوحيد الجهارة</strong> — إزالة بصمة الميكروفون، وتطبيع <span dir="ltr">RMS</span> إلى <span dir="ltr">−23 dBFS</span>.</p>
+    <p size="21" space-before="12"><strong color="primary">محاكاة الغرفة (RIR)</strong> — <span dir="ltr">pyroomacoustics</span>، زمن ارتداد <span dir="ltr">0.60 s</span> مقابل <span dir="ltr">0.30 s</span>، ومسافتان <span dir="ltr">0.4 m</span> و<span dir="ltr">2.8 m</span>.</p>
+    <p size="21" space-before="12"><strong color="primary">ضوضاء مستمرة</strong> — نسبة إشارة إلى ضوضاء <span dir="ltr">SNR = 20 dB</span> في <span dir="ltr">S1–S3</span> و<span dir="ltr">12 dB</span> في <span dir="ltr">S4</span>.</p>
+  </text>
+  <shape type="rect" x="540" y="500" width="680" height="62" fill="surface"/>
+  <text x="540" y="500" width="680" height="62" font="code" size="18" color="body-text" align="left" anchor="middle" padding="0 18"><p dir="ltr">y(t) = h_A * s_A(t) + h_B * s_B(t) + n(t)</p></text>
+  <text x="540" y="580" width="680" height="60" font="caption" size="17" color="secondary-text" line-height="1.5">4 سيناريوهات × زوجان من المتحدثين = 8 تسجيلات، مدة كل منها 120 ثانية، بمرجع زمني معروف مسبقًا.</text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">04</text>
+</slide>

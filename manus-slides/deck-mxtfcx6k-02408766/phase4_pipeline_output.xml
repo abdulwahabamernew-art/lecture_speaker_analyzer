@@ -1,0 +1,20 @@
+<slide id="phase4_pipeline_output">
+  <background color="background"/>
+  <image x="60" y="65" width="472" height="590" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/analysis-report-c0ba1679f105.jpg" fit="cover"/>
+  <text x="620" y="48" width="600" height="96" font="heading" size="32" color="primary" line-height="1.4"><strong>الأداة الموحدة: من الملف الصوتي إلى التقارير</strong></text>
+  <shape type="line" x="620" y="150" width="600" height="0" stroke="primary" stroke-width="2"/>
+  <shape type="rect" x="620" y="170" width="600" height="86" fill="surface"/>
+  <text x="620" y="170" width="600" height="86" font="code" size="15" color="body-text" align="left" anchor="middle" padding="0 16" line-height="1.6">
+    <p dir="ltr">python -m src.pipeline \</p>
+    <p dir="ltr">  --audio audio.wav --output-dir results/run_01</p>
+  </text>
+  <text x="620" y="276" width="600" height="250" font="body" line-height="1.5">
+    <p size="19"><strong color="primary">المخرجات:</strong> ملف <span dir="ltr">RTTM</span>، وحوار بصيغتي <span dir="ltr">JSON/Markdown</span>، وتقرير تحليل بصيغتي <span dir="ltr">JSON/Markdown</span>.</p>
+    <p size="19" space-before="10"><strong color="primary">التقرير يضم:</strong> نسب مشاركة كل متحدث، والأسئلة المطروحة، وأبرز فقرات الشرح مرتبةً بدرجة تعليمية.</p>
+    <p size="19" space-before="10"><strong color="primary">خيارات التشغيل:</strong> <span dir="ltr">--diarizer</span> و<span dir="ltr">--asr-model</span> و<span dir="ltr">--role-mode</span> و<span dir="ltr">--hf-token</span>.</p>
+  </text>
+  <shape type="rect" x="620" y="540" width="600" height="112" fill="surface"/>
+  <shape type="rect" x="620" y="540" width="4" height="112" fill="primary"/>
+  <text x="640" y="540" width="580" height="112" font="body" size="18" color="body-text" anchor="middle" line-height="1.5"><strong color="primary">التحقق المحلي:</strong> نجحت الاختبارات الوحدوية الثلاثة عشر (<span dir="ltr">13/13</span>) دون GPU أو إنترنت، لأن مسارات النماذج تُستبدل بدوال وهمية في الاختبار.</text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">10</text>
+</slide>

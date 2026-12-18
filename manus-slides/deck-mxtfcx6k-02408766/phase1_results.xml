@@ -1,0 +1,26 @@
+<slide id="phase1_results">
+  <background color="background"/>
+  <text x="60" y="48" width="1160" height="56" font="heading" size="34" color="primary" line-height="1.4"><strong>نتائج التجزئة: دقة عالية في السيناريوهات المتوازنة</strong></text>
+  <shape type="line" x="60" y="112" width="1160" height="0" stroke="primary" stroke-width="2"/>
+  <table x="60" y="150" width="1120" height="300" columns="3,2,2,3,1" rows="56,56,56,56,auto" font="data" size="20" color="body-text" padding="10 14" header-fill="primary" header-border="2 primary" border-h="1 #D9E0E2" align="right">
+    <tr color="surface"><td>السيناريو</td><td>توزيع الكلام</td><td>التداخل</td><td>الخلط (Confusion)</td><td>K̂</td></tr>
+    <tr><td><strong>S1_clean</strong></td><td><span dir="ltr">50 / 50</span></td><td><span dir="ltr">0%</span></td><td><span dir="ltr">0.00%–2.02%</span></td><td><span dir="ltr">2 ✓</span></td></tr>
+    <tr><td><strong>S2_overlap</strong></td><td><span dir="ltr">50 / 50</span></td><td><span dir="ltr">~15%</span></td><td><span dir="ltr">0.00%–2.02%</span></td><td><span dir="ltr">2 ✓</span></td></tr>
+    <tr><td><strong>S3_imbalanced</strong></td><td><span dir="ltr">85 / 15</span></td><td><span dir="ltr">~5%</span></td><td><span color="accent">تدهور واضح</span></td><td>—</td></tr>
+    <tr><td><strong>S4_asymmetric</strong></td><td><span dir="ltr">75 / 25</span></td><td><span dir="ltr">~8%</span></td><td><span dir="ltr">0.00%–2.02%</span></td><td><span dir="ltr">2 ✓</span></td></tr>
+  </table>
+  <shape type="rect" x="660" y="482" width="520" height="150" fill="surface"/>
+  <shape type="rect" x="660" y="482" width="520" height="4" fill="primary"/>
+  <text x="660" y="482" width="520" height="150" font="body" padding="16 18" line-height="1.45">
+    <p font="data" size="20" color="primary"><strong>لماذا تعثّر AHC؟</strong></p>
+    <p size="19" color="body-text" space-before="4">عتبة <span dir="ltr">0.65</span> الصارمة فتّتت نوافذ المتحدث الأقل كلامًا في <span dir="ltr">S3</span>، بينما ناسب التجميع الطيفي النوافذ القصيرة.</p>
+  </text>
+  <shape type="rect" x="60" y="482" width="560" height="150" fill="surface"/>
+  <shape type="rect" x="60" y="482" width="560" height="4" fill="primary"/>
+  <text x="60" y="482" width="560" height="150" font="body" padding="16 18" line-height="1.45">
+    <p font="data" size="20" color="primary"><strong>ماذا كشف JER؟</strong></p>
+    <p size="19" color="body-text" space-before="4">لأنه يزِن كل متحدث بالتساوي، أظهر إهمال متحدث الأقلية (15%) الذي يخفيه DER المجمَّع.</p>
+  </text>
+  <text x="150" y="646" width="1030" height="52" font="caption" size="15" color="secondary-text" line-height="1.45">النطاق 0.00%–2.02% هو ما أعلنه README للسيناريوهات الثلاثة مجتمعة، وليس قيمة مستقلة لكل سيناريو. الأرقام أولية، ولا تتوفر ملفات نتائج خام داخل المستودع.</text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">06</text>
+</slide>

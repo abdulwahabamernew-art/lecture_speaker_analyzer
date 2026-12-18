@@ -1,0 +1,233 @@
+{
+  "id": "deck-mxtfcx6k-02408766",
+  "title": "محلل المتحدثين في المحاضرات العربية",
+  "designType": "deck",
+  "resourceUri": "manus-resource://manus-slides/deck/deck-mxtfcx6k-02408766",
+  "widgetUri": "manus-widget://manus-slides/studio/deck/deck-mxtfcx6k-02408766",
+  "versionId": "v-mxthkkw2-f2cf2ad0",
+  "projectDir": "M:\\Workspace\\lecture_speaker_analyzer\\manus-slides\\deck-mxtfcx6k-02408766",
+  "activeFile": "phase2_results.xml",
+  "files": [
+    {
+      "path": "design.xml",
+      "mimeType": "text/xml",
+      "title": "design.xml",
+      "content": "<design lang=\"ar\" dir=\"rtl\">\n  <size width=\"1280\" height=\"720\"></size>\n  <color name=\"primary\" value=\"#1C355E\"/>\n  <color name=\"body-text\" value=\"#1A1F24\"/>\n  <color name=\"secondary-text\" value=\"#4A5568\"/>\n  <color name=\"background\" value=\"#F4F7F6\"/>\n  <color name=\"surface\" value=\"#FFFFFF\"/>\n  <color name=\"accent\" value=\"#D32F2F\"/>\n  <font name=\"display\" family=\"IBM Plex Sans Arabic\" size=\"60\"/>\n  <font name=\"heading\" family=\"IBM Plex Sans Arabic\" size=\"40\"/>\n  <font name=\"body\" family=\"Noto Naskh Arabic\" size=\"24\"/>\n  <font name=\"data\" family=\"IBM Plex Sans Arabic\" size=\"22\"/>\n  <font name=\"caption\" family=\"Noto Naskh Arabic\" size=\"16\"/>\n  <font name=\"code\" family=\"JetBrains Mono\" size=\"18\"/>\n</design>"
+    },
+    {
+      "path": "cover.xml",
+      "mimeType": "text/xml",
+      "title": "cover.xml",
+      "content": "<slide id=\"cover\">\n  <background type=\"image\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/cover-clean-2e6ffe8a1bad.jpg\" fit=\"cover\"/>\n  <shape type=\"line\" x=\"540\" y=\"182\" width=\"200\" height=\"0\" stroke=\"primary\" stroke-width=\"3\"/>\n  <text x=\"170\" y=\"206\" width=\"940\" height=\"300\" font=\"body\" align=\"center\">\n    <p font=\"display\" size=\"58\" color=\"primary\" line-height=\"1.45\"><strong>محلل المتحدثين</strong></p>\n    <p font=\"display\" size=\"58\" color=\"primary\" line-height=\"1.45\"><strong>في المحاضرات العربية</strong></p>\n    <p font=\"body\" size=\"26\" color=\"secondary-text\" line-height=\"1.6\" space-before=\"14\">من الصوت المختلط إلى تقرير حواري مصنَّف الأدوار</p>\n    <p font=\"caption\" size=\"18\" color=\"secondary-text\" line-height=\"1.6\" space-before=\"10\">ديسمبر 2026 · مشروع بحثي تدريجي · Python</p>\n  </text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">01</text>\n</slide>"
+    },
+    {
+      "path": "challenges.xml",
+      "mimeType": "text/xml",
+      "title": "challenges.xml",
+      "content": "<slide id=\"challenges\">\n  <background color=\"background\"/>\n  <text x=\"60\" y=\"48\" width=\"1160\" height=\"56\" font=\"heading\" size=\"36\" color=\"primary\" line-height=\"1.4\"><strong>التحديات في تحليل المحاضرات العربية مختلطة القناة</strong></text>\n  <shape type=\"line\" x=\"60\" y=\"112\" width=\"1160\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <text x=\"60\" y=\"130\" width=\"1160\" height=\"52\" font=\"body\" size=\"22\" color=\"secondary-text\" line-height=\"1.5\">تسجيل واحد، متحدثان، وبيئة صفية حقيقية: أربعة قيود تحكم تصميم النظام.</text>\n  <image x=\"960\" y=\"222\" width=\"260\" height=\"260\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-lecture-hall-a004cba6f47a.jpg\" fit=\"cover\"/>\n  <shape type=\"rect\" x=\"960\" y=\"222\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <image x=\"660\" y=\"222\" width=\"260\" height=\"260\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-overlap-b2c67b0beba8.jpg\" fit=\"cover\"/>\n  <shape type=\"rect\" x=\"660\" y=\"222\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <image x=\"360\" y=\"222\" width=\"260\" height=\"260\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-imbalance-9cd773174cfe.jpg\" fit=\"cover\"/>\n  <shape type=\"rect\" x=\"360\" y=\"222\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <image x=\"60\" y=\"222\" width=\"260\" height=\"260\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-privacy-ab42dab26ed5.jpg\" fit=\"cover\"/>\n  <shape type=\"rect\" x=\"60\" y=\"222\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"960\" y=\"500\" width=\"260\" height=\"120\" font=\"body\" align=\"right\">\n    <p font=\"data\" size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>لهجات متعددة</strong></p>\n    <p size=\"19\" color=\"body-text\" line-height=\"1.45\" space-before=\"4\">فصحى ولهجات محلية في التسجيل نفسه.</p>\n  </text>\n  <text x=\"660\" y=\"500\" width=\"260\" height=\"120\" font=\"body\" align=\"right\">\n    <p font=\"data\" size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>تداخل كلامي</strong></p>\n    <p size=\"19\" color=\"body-text\" line-height=\"1.45\" space-before=\"4\">متحدثان يتكلمان في اللحظة نفسها.</p>\n  </text>\n  <text x=\"360\" y=\"500\" width=\"260\" height=\"120\" font=\"body\" align=\"right\">\n    <p font=\"data\" size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>اختلال زمني</strong></p>\n    <p size=\"19\" color=\"body-text\" line-height=\"1.45\" space-before=\"4\">أستاذ يتحدث 85% وطالب 15%.</p>\n  </text>\n  <text x=\"60\" y=\"500\" width=\"260\" height=\"120\" font=\"body\" align=\"right\">\n    <p font=\"data\" size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>قيود الخصوصية</strong></p>\n    <p size=\"19\" color=\"body-text\" line-height=\"1.45\" space-before=\"4\">لا تُرفع التسجيلات الخام إلى GitHub.</p>\n  </text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">02</text>\n</slide>"
+    },
+    {
+      "path": "architecture.xml",
+      "mimeType": "text/xml",
+      "title": "architecture.xml",
+      "content": "<slide id=\"architecture\">\n  <background color=\"background\"/>\n  <text x=\"60\" y=\"48\" width=\"1160\" height=\"56\" font=\"heading\" size=\"36\" color=\"primary\" line-height=\"1.4\"><strong>المعمارية العامة للنظام (End-to-End Pipeline)</strong></text>\n  <shape type=\"line\" x=\"60\" y=\"112\" width=\"1160\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <shape type=\"rect\" x=\"960\" y=\"160\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"960\" y=\"160\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"960\" y=\"160\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 1</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>المعالجة الأولية</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\"><span dir=\"ltr\">16 kHz · Mono</span></p>\n  </text>\n  <shape type=\"rect\" x=\"660\" y=\"160\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"660\" y=\"160\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"660\" y=\"160\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 2</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>كشف النشاط الصوتي</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\">Silero VAD</p>\n  </text>\n  <shape type=\"rect\" x=\"360\" y=\"160\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"360\" y=\"160\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"360\" y=\"160\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 3</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>نوافذ منزلقة</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\"><span dir=\"ltr\">1.5 s</span> بخطوة <span dir=\"ltr\">0.5 s</span></p>\n  </text>\n  <shape type=\"rect\" x=\"60\" y=\"160\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"60\" y=\"160\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"60\" y=\"160\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 4</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>البصمة الصوتية</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\"><span dir=\"ltr\">ECAPA-TDNN · 192-d</span></p>\n  </text>\n  <shape type=\"line\" x=\"920\" y=\"225\" width=\"40\" height=\"0\" stroke=\"primary\" stroke-width=\"2\" arrow-end=\"arrow\" rotation=\"180\"/>\n  <shape type=\"line\" x=\"620\" y=\"225\" width=\"40\" height=\"0\" stroke=\"primary\" stroke-width=\"2\" arrow-end=\"arrow\" rotation=\"180\"/>\n  <shape type=\"line\" x=\"320\" y=\"225\" width=\"40\" height=\"0\" stroke=\"primary\" stroke-width=\"2\" arrow-end=\"arrow\" rotation=\"180\"/>\n  <shape type=\"line\" x=\"190\" y=\"290\" width=\"0\" height=\"40\" stroke=\"primary\" stroke-width=\"2\"/>\n  <shape type=\"line\" x=\"190\" y=\"330\" width=\"900\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <shape type=\"line\" x=\"1090\" y=\"330\" width=\"0\" height=\"40\" stroke=\"primary\" stroke-width=\"2\" arrow-end=\"arrow\"/>\n  <shape type=\"rect\" x=\"960\" y=\"370\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"960\" y=\"370\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"960\" y=\"370\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 5</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>تجميع المتحدثين</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\">AHC / Spectral + Eigengap</p>\n  </text>\n  <shape type=\"rect\" x=\"660\" y=\"370\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"660\" y=\"370\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"660\" y=\"370\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 6</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>التفريغ العربي</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\">Faster-Whisper · word timestamps</p>\n  </text>\n  <shape type=\"rect\" x=\"360\" y=\"370\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"360\" y=\"370\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"360\" y=\"370\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 7</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>الربط الزمني</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\">الكلمة ← أكبر تقاطع</p>\n  </text>\n  <shape type=\"rect\" x=\"60\" y=\"370\" width=\"260\" height=\"130\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"60\" y=\"370\" width=\"260\" height=\"4\" fill=\"primary\"/>\n  <text x=\"60\" y=\"370\" width=\"260\" height=\"130\" font=\"body\" padding=\"14 16\" align=\"right\">\n    <p font=\"data\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">المرحلة 8</p>\n    <p size=\"22\" color=\"primary\" line-height=\"1.4\"><strong>الأدوار والتقرير</strong></p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"2\">Roles + Analysis</p>\n  </text>\n  <shape type=\"line\" x=\"920\" y=\"435\" width=\"40\" height=\"0\" stroke=\"primary\" stroke-width=\"2\" arrow-end=\"arrow\" rotation=\"180\"/>\n  <shape type=\"line\" x=\"620\" y=\"435\" width=\"40\" height=\"0\" stroke=\"primary\" stroke-width=\"2\" arrow-end=\"arrow\" rotation=\"180\"/>\n  <shape type=\"line\" x=\"320\" y=\"435\" width=\"40\" height=\"0\" stroke=\"primary\" stroke-width=\"2\" arrow-end=\"arrow\" rotation=\"180\"/>\n  <text x=\"60\" y=\"530\" width=\"1160\" height=\"60\" font=\"body\" size=\"20\" color=\"secondary-text\" line-height=\"1.5\">كل مرحلة تُنتج مخرجًا وسيطًا قابلًا للفحص: <span dir=\"ltr\">RTTM</span> و<span dir=\"ltr\">JSON</span> و<span dir=\"ltr\">Markdown</span>، ما يسمح بتقييم كل خطوة على حدة بدل تقييم الصندوق الأسود.</text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">03</text>\n</slide>"
+    },
+    {
+      "path": "data_strategy.xml",
+      "mimeType": "text/xml",
+      "title": "data_strategy.xml",
+      "content": "<slide id=\"data_strategy\">\n  <background color=\"background\"/>\n  <image x=\"0\" y=\"0\" width=\"480\" height=\"720\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/data-recording-a54c9106030f.jpg\" fit=\"cover\"/>\n  <text x=\"540\" y=\"48\" width=\"680\" height=\"100\" font=\"heading\" size=\"34\" color=\"primary\" line-height=\"1.4\"><strong>استراتيجية البيانات والخلط الاصطناعي (Synthetic Mixing)</strong></text>\n  <shape type=\"line\" x=\"540\" y=\"160\" width=\"680\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"178\" width=\"680\" height=\"310\" font=\"body\" line-height=\"1.5\">\n    <p size=\"21\"><strong color=\"primary\">بث مباشر (Streaming)</strong> — قراءة المقاطع من <span dir=\"ltr\">Hugging Face</span> دون تنزيل المجموعة كاملة.</p>\n    <p size=\"21\" space-before=\"12\"><strong color=\"primary\">قص الصمت وتوحيد الجهارة</strong> — إزالة بصمة الميكروفون، وتطبيع <span dir=\"ltr\">RMS</span> إلى <span dir=\"ltr\">−23 dBFS</span>.</p>\n    <p size=\"21\" space-before=\"12\"><strong color=\"primary\">محاكاة الغرفة (RIR)</strong> — <span dir=\"ltr\">pyroomacoustics</span>، زمن ارتداد <span dir=\"ltr\">0.60 s</span> مقابل <span dir=\"ltr\">0.30 s</span>، ومسافتان <span dir=\"ltr\">0.4 m</span> و<span dir=\"ltr\">2.8 m</span>.</p>\n    <p size=\"21\" space-before=\"12\"><strong color=\"primary\">ضوضاء مستمرة</strong> — نسبة إشارة إلى ضوضاء <span dir=\"ltr\">SNR = 20 dB</span> في <span dir=\"ltr\">S1–S3</span> و<span dir=\"ltr\">12 dB</span> في <span dir=\"ltr\">S4</span>.</p>\n  </text>\n  <shape type=\"rect\" x=\"540\" y=\"500\" width=\"680\" height=\"62\" fill=\"surface\"/>\n  <text x=\"540\" y=\"500\" width=\"680\" height=\"62\" font=\"code\" size=\"18\" color=\"body-text\" align=\"left\" anchor=\"middle\" padding=\"0 18\"><p dir=\"ltr\">y(t) = h_A * s_A(t) + h_B * s_B(t) + n(t)</p></text>\n  <text x=\"540\" y=\"580\" width=\"680\" height=\"60\" font=\"caption\" size=\"17\" color=\"secondary-text\" line-height=\"1.5\">4 سيناريوهات × زوجان من المتحدثين = 8 تسجيلات، مدة كل منها 120 ثانية، بمرجع زمني معروف مسبقًا.</text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">04</text>\n</slide>"
+    },
+    {
+      "path": "phase1_diarization.xml",
+      "mimeType": "text/xml",
+      "title": "phase1_diarization.xml",
+      "content": "<slide id=\"phase1_diarization\">\n  <background color=\"background\"/>\n  <text x=\"60\" y=\"48\" width=\"1160\" height=\"56\" font=\"heading\" size=\"34\" color=\"primary\" line-height=\"1.4\"><strong>المرحلة 1: تجزئة المتحدثين (Speaker Diarization)</strong></text>\n  <shape type=\"line\" x=\"60\" y=\"112\" width=\"1160\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <image x=\"880\" y=\"150\" width=\"340\" height=\"510\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/diarization-spectrogram-bd8bd343f115.jpg\" fit=\"cover\"/>\n  <text x=\"60\" y=\"150\" width=\"780\" height=\"400\" font=\"body\" line-height=\"1.5\">\n    <p font=\"data\" size=\"18\" color=\"secondary-text\" line-height=\"1.4\">خط الأساس الجاهز</p>\n    <p size=\"21\" space-before=\"2\"><strong color=\"primary\">pyannote community-1</strong> — نظام مدرَّب جاهز، يتطلب <span dir=\"ltr\">HF_TOKEN</span>، ويُستخدم مرجعًا للمقارنة.</p>\n    <p font=\"data\" size=\"18\" color=\"secondary-text\" line-height=\"1.4\" space-before=\"16\">المسار التعليمي المبني يدويًا</p>\n    <ul bullet=\"▪\">\n      <li size=\"21\" space-before=\"2\">Silero VAD لكشف فترات الكلام</li>\n      <li size=\"21\">نوافذ <span dir=\"ltr\">1.5 s</span> بخطوة <span dir=\"ltr\">0.5 s</span></li>\n      <li size=\"21\">ECAPA-TDNN إلى متجه <span dir=\"ltr\">192-d</span> مع تطبيع L2</li>\n      <li size=\"21\">تشابه جيبي ثم AHC (عتبة <span dir=\"ltr\">0.65</span>) أو Spectral + Eigengap</li>\n    </ul>\n    <p size=\"21\" space-before=\"14\">التقييم بـ <span dir=\"ltr\">DER</span> و<span dir=\"ltr\">JER</span>، وعدد المتحدثين المقدَّر <span dir=\"ltr\">K̂</span> مقابل <span dir=\"ltr\">K = 2</span>.</p>\n  </text>\n  <shape type=\"rect\" x=\"60\" y=\"556\" width=\"780\" height=\"104\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"60\" y=\"556\" width=\"4\" height=\"104\" fill=\"primary\"/>\n  <text x=\"76\" y=\"556\" width=\"748\" height=\"104\" font=\"code\" size=\"17\" color=\"body-text\" align=\"left\" anchor=\"middle\" line-height=\"1.6\">\n    <p dir=\"ltr\">S(i,j) = e_i^T e_j / (||e_i|| ||e_j||)</p>\n    <p dir=\"ltr\">L = I − D^(−1/2) A D^(−1/2)</p>\n  </text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">05</text>\n</slide>"
+    },
+    {
+      "path": "phase1_results.xml",
+      "mimeType": "text/xml",
+      "title": "phase1_results.xml",
+      "content": "<slide id=\"phase1_results\">\n  <background color=\"background\"/>\n  <text x=\"60\" y=\"48\" width=\"1160\" height=\"56\" font=\"heading\" size=\"34\" color=\"primary\" line-height=\"1.4\"><strong>نتائج التجزئة: دقة عالية في السيناريوهات المتوازنة</strong></text>\n  <shape type=\"line\" x=\"60\" y=\"112\" width=\"1160\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <table x=\"60\" y=\"150\" width=\"1120\" height=\"300\" columns=\"3,2,2,3,1\" rows=\"56,56,56,56,auto\" font=\"data\" size=\"20\" color=\"body-text\" padding=\"10 14\" header-fill=\"primary\" header-border=\"2 primary\" border-h=\"1 #D9E0E2\" align=\"right\">\n    <tr color=\"surface\"><td>السيناريو</td><td>توزيع الكلام</td><td>التداخل</td><td>الخلط (Confusion)</td><td>K̂</td></tr>\n    <tr><td><strong>S1_clean</strong></td><td><span dir=\"ltr\">50 / 50</span></td><td><span dir=\"ltr\">0%</span></td><td><span dir=\"ltr\">0.00%–2.02%</span></td><td><span dir=\"ltr\">2 ✓</span></td></tr>\n    <tr><td><strong>S2_overlap</strong></td><td><span dir=\"ltr\">50 / 50</span></td><td><span dir=\"ltr\">~15%</span></td><td><span dir=\"ltr\">0.00%–2.02%</span></td><td><span dir=\"ltr\">2 ✓</span></td></tr>\n    <tr><td><strong>S3_imbalanced</strong></td><td><span dir=\"ltr\">85 / 15</span></td><td><span dir=\"ltr\">~5%</span></td><td><span color=\"accent\">تدهور واضح</span></td><td>—</td></tr>\n    <tr><td><strong>S4_asymmetric</strong></td><td><span dir=\"ltr\">75 / 25</span></td><td><span dir=\"ltr\">~8%</span></td><td><span dir=\"ltr\">0.00%–2.02%</span></td><td><span dir=\"ltr\">2 ✓</span></td></tr>\n  </table>\n  <shape type=\"rect\" x=\"660\" y=\"482\" width=\"520\" height=\"150\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"660\" y=\"482\" width=\"520\" height=\"4\" fill=\"primary\"/>\n  <text x=\"660\" y=\"482\" width=\"520\" height=\"150\" font=\"body\" padding=\"16 18\" line-height=\"1.45\">\n    <p font=\"data\" size=\"20\" color=\"primary\"><strong>لماذا تعثّر AHC؟</strong></p>\n    <p size=\"19\" color=\"body-text\" space-before=\"4\">عتبة <span dir=\"ltr\">0.65</span> الصارمة فتّتت نوافذ المتحدث الأقل كلامًا في <span dir=\"ltr\">S3</span>، بينما ناسب التجميع الطيفي النوافذ القصيرة.</p>\n  </text>\n  <shape type=\"rect\" x=\"60\" y=\"482\" width=\"560\" height=\"150\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"60\" y=\"482\" width=\"560\" height=\"4\" fill=\"primary\"/>\n  <text x=\"60\" y=\"482\" width=\"560\" height=\"150\" font=\"body\" padding=\"16 18\" line-height=\"1.45\">\n    <p font=\"data\" size=\"20\" color=\"primary\"><strong>ماذا كشف JER؟</strong></p>\n    <p size=\"19\" color=\"body-text\" space-before=\"4\">لأنه يزِن كل متحدث بالتساوي، أظهر إهمال متحدث الأقلية (15%) الذي يخفيه DER المجمَّع.</p>\n  </text>\n  <text x=\"150\" y=\"646\" width=\"1030\" height=\"52\" font=\"caption\" size=\"15\" color=\"secondary-text\" line-height=\"1.45\">النطاق 0.00%–2.02% هو ما أعلنه README للسيناريوهات الثلاثة مجتمعة، وليس قيمة مستقلة لكل سيناريو. الأرقام أولية، ولا تتوفر ملفات نتائج خام داخل المستودع.</text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">06</text>\n</slide>"
+    },
+    {
+      "path": "phase2_asr_align.xml",
+      "mimeType": "text/xml",
+      "title": "phase2_asr_align.xml",
+      "content": "<slide id=\"phase2_asr_align\">\n  <background color=\"background\"/>\n  <image x=\"800\" y=\"0\" width=\"480\" height=\"720\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/asr-alignment-cf8fd6f22ede.jpg\" fit=\"cover\"/>\n  <text x=\"60\" y=\"48\" width=\"680\" height=\"100\" font=\"heading\" size=\"32\" color=\"primary\" line-height=\"1.4\"><strong>المرحلة 2: التفريغ العربي والربط الزمني (ASR &amp; Alignment)</strong></text>\n  <shape type=\"line\" x=\"60\" y=\"160\" width=\"680\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <text x=\"60\" y=\"180\" width=\"680\" height=\"360\" font=\"body\" line-height=\"1.5\">\n    <p size=\"20\"><strong color=\"primary\">التفريغ بتوقيت الكلمات</strong> — <span dir=\"ltr\">Faster-Whisper large-v3-turbo</span> مع <span dir=\"ltr\">word_timestamps</span>، و<span dir=\"ltr\">beam = 5</span>، و<span dir=\"ltr\">float16</span> على GPU و<span dir=\"ltr\">int8</span> على CPU.</p>\n    <p size=\"20\" space-before=\"12\"><strong color=\"primary\">تطبيع النص العربي</strong> — إزالة التشكيل والتطويل والترقيم، وتوحيد الألف (أ إ آ ← ا)، وتوحيد الأرقام.</p>\n    <p size=\"20\" space-before=\"12\"><strong color=\"primary\">الربط الزمني</strong> — الكلمة تُنسب إلى أكبر تقاطع مع مقاطع المتحدثين، ثم إلى أقرب مقطع خلال <span dir=\"ltr\">0.5 s</span>، وإلا تُوسم <span dir=\"ltr\">UNKNOWN</span>.</p>\n    <p size=\"20\" space-before=\"12\"><strong color=\"primary\">دمج المداخلات</strong> — كلمات المتحدث نفسه تُدمج في دور واحد إذا كان الفاصل <span dir=\"ltr\">≤ 1.2 s</span>.</p>\n  </text>\n  <shape type=\"rect\" x=\"60\" y=\"556\" width=\"680\" height=\"76\" fill=\"surface\"/>\n  <text x=\"60\" y=\"556\" width=\"680\" height=\"76\" font=\"data\" size=\"20\" color=\"primary\" align=\"center\" anchor=\"middle\"><p><strong>WER · CER · cpWER</strong></p></text>\n  <text x=\"60\" y=\"644\" width=\"680\" height=\"40\" font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.4\">ثلاثة مقاييس: دقة النص وحدها، وعلى مستوى الحرف، ثم دقة النص منسوبًا إلى المتحدث.</text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">07</text>\n</slide>"
+    },
+    {
+      "path": "phase2_results.xml",
+      "mimeType": "text/xml",
+      "title": "phase2_results.xml",
+      "content": "<slide id=\"phase2_results\">\n  <background color=\"background\"/>\n  <text x=\"60\" y=\"48\" width=\"1160\" height=\"56\" font=\"heading\" size=\"34\" color=\"primary\" line-height=\"1.4\"><strong>تحسّن دقة التعرف (WER) وأثر التطبيع العربي</strong></text>\n  <shape type=\"line\" x=\"60\" y=\"112\" width=\"1160\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <text x=\"60\" y=\"146\" width=\"560\" height=\"44\" font=\"data\" size=\"20\" color=\"secondary-text\" line-height=\"1.4\">نسبة خطأ الكلمات قبل التطبيع وبعده</text>\n  <chart type=\"column\" x=\"60\" y=\"196\" width=\"560\" height=\"330\" font=\"data\" text-size=\"18\" color=\"secondary-text,accent\" categories=\"WER خام,WER بعد التطبيع\" legend=\"none\" data-labels=\"true\" y-min=\"0\" y-max=\"100\" y-title=\"WER (%)\" gridlines=\"h\" gridline-color=\"#D9E0E2\" gap-width=\"220\">\n    <series name=\"WER\" values=\"74.7,65.6\" label-expr=\"{value:.1f}%\"/>\n  </chart>\n  <shape type=\"rect\" x=\"660\" y=\"196\" width=\"560\" height=\"88\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"660\" y=\"196\" width=\"4\" height=\"88\" fill=\"accent\"/>\n  <text x=\"680\" y=\"196\" width=\"540\" height=\"88\" font=\"body\" anchor=\"middle\" line-height=\"1.45\">\n    <p font=\"data\" size=\"34\" color=\"accent\"><strong>65.6%</strong></p>\n    <p font=\"data\" size=\"17\" color=\"secondary-text\">WER بعد التطبيع، مقابل 74.7% قبله</p>\n  </text>\n  <shape type=\"rect\" x=\"660\" y=\"298\" width=\"560\" height=\"88\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"660\" y=\"298\" width=\"4\" height=\"88\" fill=\"primary\"/>\n  <text x=\"680\" y=\"298\" width=\"540\" height=\"88\" font=\"body\" anchor=\"middle\" line-height=\"1.45\">\n    <p font=\"data\" size=\"34\" color=\"primary\"><strong>64.4%</strong></p>\n    <p font=\"data\" size=\"17\" color=\"secondary-text\">cpWER — النص منسوبًا إلى المتحدث</p>\n  </text>\n  <shape type=\"rect\" x=\"660\" y=\"400\" width=\"560\" height=\"88\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"660\" y=\"400\" width=\"4\" height=\"88\" fill=\"primary\"/>\n  <text x=\"680\" y=\"400\" width=\"540\" height=\"88\" font=\"body\" anchor=\"middle\" line-height=\"1.45\">\n    <p font=\"data\" size=\"32\" color=\"primary\"><strong><span dir=\"ltr\">16.3–16.8%</span></strong></p>\n    <p font=\"data\" size=\"17\" color=\"secondary-text\">DER لكلا النظامين مع تقدير صحيح K = 2</p>\n  </text>\n  <text x=\"660\" y=\"510\" width=\"560\" height=\"120\" font=\"body\" size=\"19\" color=\"body-text\" line-height=\"1.5\"><strong color=\"primary\">قراءة نقدية:</strong> تطابق cpWER مع WER يعني أن الإسناد لم يضف خطأً كبيرًا، لكن cpWER يسمح بأفضل تبديل لهويات المتحدثين، فلا يكفي وحده كبرهان على صحة الإسناد.</text>\n  <text x=\"60\" y=\"560\" width=\"560\" height=\"80\" font=\"caption\" size=\"16\" color=\"secondary-text\" line-height=\"1.5\">التطبيع ليس محايدًا: توحيد الألف والأرقام يخفّض WER لأسباب اصطلاحية، لذا يجب إعلان سياسة التطبيع مع كل رقم.</text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">08</text>\n</slide>"
+    },
+    {
+      "path": "phase3_roles.xml",
+      "mimeType": "text/xml",
+      "title": "phase3_roles.xml",
+      "content": "<slide id=\"phase3_roles\">\n  <background color=\"background\"/>\n  <text x=\"60\" y=\"48\" width=\"1160\" height=\"56\" font=\"heading\" size=\"34\" color=\"primary\" line-height=\"1.4\"><strong>المرحلة 3: تصنيف الأدوار الحوارية (أستاذ مقابل طالب)</strong></text>\n  <shape type=\"line\" x=\"60\" y=\"112\" width=\"1160\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <text x=\"60\" y=\"130\" width=\"1160\" height=\"40\" font=\"body\" size=\"21\" color=\"secondary-text\" line-height=\"1.4\">التصنيف على مستوى المتحدث الكامل، لا على جملة معزولة قد تكون مشوّشة.</text>\n  <shape type=\"rect\" x=\"860\" y=\"186\" width=\"360\" height=\"286\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"860\" y=\"186\" width=\"360\" height=\"4\" fill=\"primary\"/>\n  <text x=\"860\" y=\"186\" width=\"360\" height=\"286\" font=\"body\" padding=\"18\" line-height=\"1.45\">\n    <p font=\"data\" size=\"22\" color=\"primary\"><strong>الخصائص الزمنية</strong></p>\n    <p size=\"18\" color=\"body-text\" space-before=\"6\">نسبة زمن الحديث، متوسط طول المداخلة، وعدد الكلمات لكل مداخلة.</p>\n    <p font=\"code\" size=\"15\" color=\"secondary-text\" dir=\"ltr\" align=\"left\" space-before=\"14\">0.6 × ratio + 0.4 × min(1, mean/15)</p>\n  </text>\n  <shape type=\"rect\" x=\"460\" y=\"186\" width=\"360\" height=\"286\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"460\" y=\"186\" width=\"360\" height=\"4\" fill=\"primary\"/>\n  <text x=\"460\" y=\"186\" width=\"360\" height=\"286\" font=\"body\" padding=\"18\" line-height=\"1.45\">\n    <p font=\"data\" size=\"22\" color=\"primary\"><strong>الخصائص النصية</strong></p>\n    <p size=\"18\" color=\"body-text\" space-before=\"6\">كثافة صيغ الشرح والتوجيه مقابل صيغ الاستفهام والاستيضاح.</p>\n    <p font=\"code\" size=\"15\" color=\"secondary-text\" dir=\"ltr\" align=\"left\" space-before=\"14\">instructional − 0.8 × inquiry</p>\n  </text>\n  <shape type=\"rect\" x=\"60\" y=\"186\" width=\"360\" height=\"286\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"60\" y=\"186\" width=\"360\" height=\"4\" fill=\"primary\"/>\n  <text x=\"60\" y=\"186\" width=\"360\" height=\"286\" font=\"body\" padding=\"18\" line-height=\"1.45\">\n    <p font=\"data\" size=\"22\" color=\"primary\"><strong>الدمج والقرار</strong></p>\n    <p size=\"18\" color=\"body-text\" space-before=\"6\">الأعلى درجة يُسمّى أستاذًا أو محاورًا، والآخر طالبًا أو ضيفًا.</p>\n    <p font=\"code\" size=\"15\" color=\"secondary-text\" dir=\"ltr\" align=\"left\" space-before=\"14\">0.45 × temporal + 0.55 × text</p>\n  </text>\n  <text x=\"60\" y=\"500\" width=\"1160\" height=\"60\" font=\"body\" size=\"20\" color=\"body-text\" line-height=\"1.5\">ثلاثة أوضاع للمقارنة: <span dir=\"ltr\">temporal_only</span> و<span dir=\"ltr\">text_only</span> و<span dir=\"ltr\">multimodal_fused</span>، تُقاس بـ <span dir=\"ltr\">Accuracy</span> و<span dir=\"ltr\">Macro-F1</span>.</text>\n  <shape type=\"rect\" x=\"60\" y=\"570\" width=\"1160\" height=\"80\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"60\" y=\"570\" width=\"4\" height=\"80\" fill=\"accent\"/>\n  <text x=\"80\" y=\"570\" width=\"1120\" height=\"80\" font=\"body\" size=\"18\" color=\"body-text\" anchor=\"middle\" line-height=\"1.5\"><strong color=\"primary\">حدّ منهجي:</strong> المصنّف قواعد معجمية وزمنية (heuristic) لا نموذجًا مدرَّبًا، ولم تُنشر بعد درجات Accuracy وMacro-F1 الخاصة به في المستودع.</text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">09</text>\n</slide>"
+    },
+    {
+      "path": "phase4_pipeline_output.xml",
+      "mimeType": "text/xml",
+      "title": "phase4_pipeline_output.xml",
+      "content": "<slide id=\"phase4_pipeline_output\">\n  <background color=\"background\"/>\n  <image x=\"60\" y=\"65\" width=\"472\" height=\"590\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/analysis-report-c0ba1679f105.jpg\" fit=\"cover\"/>\n  <text x=\"620\" y=\"48\" width=\"600\" height=\"96\" font=\"heading\" size=\"32\" color=\"primary\" line-height=\"1.4\"><strong>الأداة الموحدة: من الملف الصوتي إلى التقارير</strong></text>\n  <shape type=\"line\" x=\"620\" y=\"150\" width=\"600\" height=\"0\" stroke=\"primary\" stroke-width=\"2\"/>\n  <shape type=\"rect\" x=\"620\" y=\"170\" width=\"600\" height=\"86\" fill=\"surface\"/>\n  <text x=\"620\" y=\"170\" width=\"600\" height=\"86\" font=\"code\" size=\"15\" color=\"body-text\" align=\"left\" anchor=\"middle\" padding=\"0 16\" line-height=\"1.6\">\n    <p dir=\"ltr\">python -m src.pipeline \\</p>\n    <p dir=\"ltr\">  --audio audio.wav --output-dir results/run_01</p>\n  </text>\n  <text x=\"620\" y=\"276\" width=\"600\" height=\"250\" font=\"body\" line-height=\"1.5\">\n    <p size=\"19\"><strong color=\"primary\">المخرجات:</strong> ملف <span dir=\"ltr\">RTTM</span>، وحوار بصيغتي <span dir=\"ltr\">JSON/Markdown</span>، وتقرير تحليل بصيغتي <span dir=\"ltr\">JSON/Markdown</span>.</p>\n    <p size=\"19\" space-before=\"10\"><strong color=\"primary\">التقرير يضم:</strong> نسب مشاركة كل متحدث، والأسئلة المطروحة، وأبرز فقرات الشرح مرتبةً بدرجة تعليمية.</p>\n    <p size=\"19\" space-before=\"10\"><strong color=\"primary\">خيارات التشغيل:</strong> <span dir=\"ltr\">--diarizer</span> و<span dir=\"ltr\">--asr-model</span> و<span dir=\"ltr\">--role-mode</span> و<span dir=\"ltr\">--hf-token</span>.</p>\n  </text>\n  <shape type=\"rect\" x=\"620\" y=\"540\" width=\"600\" height=\"112\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"620\" y=\"540\" width=\"4\" height=\"112\" fill=\"primary\"/>\n  <text x=\"640\" y=\"540\" width=\"580\" height=\"112\" font=\"body\" size=\"18\" color=\"body-text\" anchor=\"middle\" line-height=\"1.5\"><strong color=\"primary\">التحقق المحلي:</strong> نجحت الاختبارات الوحدوية الثلاثة عشر (<span dir=\"ltr\">13/13</span>) دون GPU أو إنترنت، لأن مسارات النماذج تُستبدل بدوال وهمية في الاختبار.</text>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">10</text>\n</slide>"
+    },
+    {
+      "path": "future_roadmap.xml",
+      "mimeType": "text/xml",
+      "title": "future_roadmap.xml",
+      "content": "<slide id=\"future_roadmap\">\n  <background color=\"background\"/>\n  <text x=\"60\" y=\"36\" width=\"1160\" height=\"56\" font=\"heading\" size=\"34\" color=\"primary\" line-height=\"1.4\"><strong>القيود الحالية والآفاق المستقبلية</strong></text>\n  <text x=\"60\" y=\"96\" width=\"1160\" height=\"40\" font=\"body\" size=\"21\" color=\"secondary-text\" line-height=\"1.4\">ما لا يغطيه النظام اليوم، وما الخطوة التالية في كل اتجاه.</text>\n  <shape type=\"rect\" x=\"860\" y=\"150\" width=\"360\" height=\"110\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"860\" y=\"150\" width=\"360\" height=\"4\" fill=\"primary\"/>\n  <text x=\"860\" y=\"150\" width=\"360\" height=\"110\" font=\"body\" padding=\"12 16\" line-height=\"1.4\">\n    <p font=\"data\" size=\"20\" color=\"primary\"><strong>التوسع إلى <span dir=\"ltr\">K &gt; 2</span></strong></p>\n    <p size=\"17\" color=\"body-text\" space-before=\"2\">قاعات متعددة الطلاب، وتقدير عدد المتحدثين تلقائيًا.</p>\n  </text>\n  <shape type=\"rect\" x=\"460\" y=\"150\" width=\"360\" height=\"110\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"460\" y=\"150\" width=\"360\" height=\"4\" fill=\"primary\"/>\n  <text x=\"460\" y=\"150\" width=\"360\" height=\"110\" font=\"body\" padding=\"12 16\" line-height=\"1.4\">\n    <p font=\"data\" size=\"20\" color=\"primary\"><strong>التداخل الكثيف</strong></p>\n    <p size=\"17\" color=\"body-text\" space-before=\"2\">التصويت الحالي يختار متحدثًا واحدًا لكل <span dir=\"ltr\">50 ms</span>، فلا يمثل التزامن.</p>\n  </text>\n  <shape type=\"rect\" x=\"60\" y=\"150\" width=\"360\" height=\"110\" fill=\"surface\"/>\n  <shape type=\"rect\" x=\"60\" y=\"150\" width=\"360\" height=\"4\" fill=\"primary\"/>\n  <text x=\"60\" y=\"150\" width=\"360\" height=\"110\" font=\"body\" padding=\"12 16\" line-height=\"1.4\">\n    <p font=\"data\" size=\"20\" color=\"primary\"><strong>اللهجات والبيانات</strong></p>\n    <p size=\"17\" color=\"body-text\" space-before=\"2\">ضبط دقيق للهجات، وتقييم على بيانات واقعية مستقلة.</p>\n  </text>\n  <image x=\"0\" y=\"280\" width=\"1280\" height=\"440\" src=\"M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/future-hall-c3ede3618c88.jpg\" fit=\"cover\"/>\n  <text x=\"60\" y=\"672\" width=\"80\" height=\"28\" font=\"caption\" size=\"16\" color=\"secondary-text\" align=\"left\">11</text>\n</slide>"
+    }
+  ],
+  "scaffolds": [],
+  "viewState": {
+    "mode": "preview",
+    "zoom": 1,
+    "slide_ids": [
+      "cover",
+      "challenges",
+      "architecture",
+      "data_strategy",
+      "phase1_diarization",
+      "phase1_results",
+      "phase2_asr_align",
+      "phase2_results",
+      "phase3_roles",
+      "phase4_pipeline_output",
+      "future_roadmap"
+    ],
+    "outline": [
+      {
+        "id": "cover",
+        "title": "محلل المتحدثين في المحاضرات العربية: مشروع بحثي وتطبيقي للذكاء الاصطناعي الصوتي",
+        "summary": "[Title, subtitle, and project metadata only] العنوان: محلل المتحدثين في المحاضرات العربية، العنوان الفرعي: مشروع بحثي وتطبيقي للذكاء الاصطناعي الصوتي. المطور: كاتب التاريخ. التاريخ: ديسمبر 2026.",
+        "slide_template_key": "cover",
+        "state": "edited"
+      },
+      {
+        "id": "challenges",
+        "title": "التحديات في تحليل المحاضرات العربية مختلطة القناة",
+        "summary": "[4 items with short explanations] تحديات اللهجات، التداخل الكلامي (Overlap)، اختلال التوازن الزمني (Imbalance)، وقيود خصوصية البيانات.",
+        "slide_template_key": "problem",
+        "state": "edited"
+      },
+      {
+        "id": "architecture",
+        "title": "المعمارية العامة للنظام (End-to-End Pipeline)",
+        "summary": "[7 stages with flow arrows] المخطط الانسيابي: Audio -> VAD -> Embedding -> Clustering -> ASR -> Alignment -> Roles -> Report.",
+        "slide_template_key": "pipeline",
+        "state": "edited"
+      },
+      {
+        "id": "data_strategy",
+        "title": "استراتيجية البيانات والخلط الاصطناعي (Synthetic Mixing)",
+        "summary": "[4 items explaining data prep] البث المباشر (Streaming)، قص الصمت، توحيد RMS، ومحاكاة الغرفة (RIR) والضوضاء.",
+        "slide_template_key": "problem",
+        "state": "edited"
+      },
+      {
+        "id": "phase1_diarization",
+        "title": "المرحلة 1: تجزئة المتحدثين (Speaker Diarization) المنهج التعليمي",
+        "summary": "[4 components and 3 notes] المنهج التعليمي: Silero VAD، ECAPA-TDNN، AHC vs Spectral Clustering. مقاييس DER وJER.",
+        "slide_template_key": "diarization",
+        "state": "edited"
+      },
+      {
+        "id": "phase1_results",
+        "title": "نتائج التجزئة: دقة مذهلة في السيناريوهات المتوازنة",
+        "summary": "[Small comparison table and 2 notes] أرقام Confusion (0% - 2.02%) في S1/S2/S4. تعثر AHC في S3 بسبب اختلال التوازن.",
+        "slide_template_key": "results",
+        "state": "edited"
+      },
+      {
+        "id": "phase2_asr_align",
+        "title": "المرحلة 2: التفريغ العربي والربط الزمني (ASR & Alignment)",
+        "summary": "[4 steps and 3 metrics] Faster-Whisper (large-v3-turbo)، توقيت الكلمات، تطبيع النص العربي، وإسناد الكلمات للمتحدث.",
+        "slide_template_key": "asr",
+        "state": "edited"
+      },
+      {
+        "id": "phase2_results",
+        "title": "تحسن دقة التعرف (WER) وأثر التطبيع العربي",
+        "summary": "[Comparison chart and key takeaway] هبوط WER من 74.7% إلى 65.6% بعد التطبيع العربي. تطابق cpWER (64.4%) مع WER كبرهان إسناد.",
+        "slide_template_key": "results",
+        "state": "edited"
+      },
+      {
+        "id": "phase3_roles",
+        "title": "المرحلة 3: تصنيف الأدوار الحوارية (أستاذ مقابل طالب)",
+        "summary": "[3 layers and 4 outputs] خصائص زمنية (0.6 ratio) + نصية (Instructional/Inquiry) -> دمج (0.45/0.55) -> أستاذ/طالب.",
+        "slide_template_key": "roles",
+        "state": "edited"
+      },
+      {
+        "id": "phase4_pipeline_output",
+        "title": "الأداة الموحدة: من الملف الصوتي إلى التقارير التحليلية",
+        "summary": "[Sample dialogue report and 2 charts] مخرجات النظام: نسب المشاركة، الأسئلة، وفقرات الشرح. أمر التشغيل: python -m src.pipeline.",
+        "slide_template_key": "pipeline",
+        "state": "edited"
+      },
+      {
+        "id": "future_roadmap",
+        "title": "القيود والآفاق المستقبلية: نحو نظام أكثر شمولية",
+        "summary": "[CLI command and 3 next steps] التوسع لمتعدد المتحدثين (K > 2)، معالجة التداخل، وضبط اللهجات. سياسة البيانات (عدم الرفع).",
+        "slide_template_key": "next",
+        "state": "edited"
+      }
+    ],
+    "generate_mode": "pptx",
+    "isPptxSlides": true,
+    "canvas_size": [
+      1280,
+      720
+    ],
+    "deck_topic": "research_academic",
+    "style_request": "تنسيق أكاديمي أنيق، ألوان هادئة (كحلي ورمادي مع أحمر للنتائج)، خطوط عربية واضحة (Noto Naskh/IBM Plex Sans)، خلفيات تجريدية صوتية أو طبية/تعليمية هادئة. اتجاه RTL. لا تستخدم أدمغة متوهجة أو صور تقنية عامة. استخدم مخططات علمية.",
+    "assets": {
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/cover-clean-2e6ffe8a1bad.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/2e6ffe8a1bad687d5906e8a976bb4043a827e71aefdc5040da8d41d06f99397e.jpg",
+        "sha256": "2e6ffe8a1bad687d5906e8a976bb4043a827e71aefdc5040da8d41d06f99397e"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-lecture-hall-a004cba6f47a.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/a004cba6f47a29ff2018cfc5310064f76a092bc8036f4bf9ad52326e2280fe88.jpg",
+        "sha256": "a004cba6f47a29ff2018cfc5310064f76a092bc8036f4bf9ad52326e2280fe88"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-overlap-b2c67b0beba8.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/b2c67b0beba8b3afced0cdcb3756ba960d6f396a2bce40c1a84c1edef8082884.jpg",
+        "sha256": "b2c67b0beba8b3afced0cdcb3756ba960d6f396a2bce40c1a84c1edef8082884"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-imbalance-9cd773174cfe.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/9cd773174cfe707841dee4de890a5a2cbc8e796ec1d2a76b44fd324d14a761b6.jpg",
+        "sha256": "9cd773174cfe707841dee4de890a5a2cbc8e796ec1d2a76b44fd324d14a761b6"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-privacy-ab42dab26ed5.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/ab42dab26ed525eb7f89e783e9d9cee5fa6ffebf612801d9667b7209d9d172c5.jpg",
+        "sha256": "ab42dab26ed525eb7f89e783e9d9cee5fa6ffebf612801d9667b7209d9d172c5"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/data-recording-a54c9106030f.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/a54c9106030f1a943ef0033393674b9550d3072e99cbb96a52237b8e5bd39522.jpg",
+        "sha256": "a54c9106030f1a943ef0033393674b9550d3072e99cbb96a52237b8e5bd39522"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/diarization-spectrogram-bd8bd343f115.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/bd8bd343f115568a33523b170873715044b5cc379ac7f58a0c6236eb41b3f8df.jpg",
+        "sha256": "bd8bd343f115568a33523b170873715044b5cc379ac7f58a0c6236eb41b3f8df"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/asr-alignment-cf8fd6f22ede.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/cf8fd6f22ede8d0a5f708584bae18fb255133d4c6579dded97ffed3fcf1990a7.jpg",
+        "sha256": "cf8fd6f22ede8d0a5f708584bae18fb255133d4c6579dded97ffed3fcf1990a7"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/analysis-report-c0ba1679f105.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/c0ba1679f105fa666226ab5853fe06b3cb403b5cf168a546d044b5720d3e892c.jpg",
+        "sha256": "c0ba1679f105fa666226ab5853fe06b3cb403b5cf168a546d044b5720d3e892c"
+      },
+      "M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/future-hall-c3ede3618c88.jpg": {
+        "key": "slide-assets/sub_Zbf5hhSN2nQOpjsdTWy_1Of46ZFapDtp38HbMBVDTPB4LTTyM_wxa5B_V5r2BYNn4NRZICrX4xJS/deck-mxtfcx6k-02408766/c3ede3618c887d4254cda88bb05b816df73545932d28dec5c90939f61d3cffc9.jpg",
+        "sha256": "c3ede3618c887d4254cda88bb05b816df73545932d28dec5c90939f61d3cffc9"
+      }
+    }
+  },
+  "createdAt": "2026-12-18T20:12:23.420Z",
+  "updatedAt": "2026-12-18T21:14:22.068Z"
+}

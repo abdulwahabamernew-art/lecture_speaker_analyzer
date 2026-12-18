@@ -1,0 +1,11 @@
+<slide id="cover">
+  <background type="image" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/cover-clean-2e6ffe8a1bad.jpg" fit="cover"/>
+  <shape type="line" x="540" y="182" width="200" height="0" stroke="primary" stroke-width="3"/>
+  <text x="170" y="206" width="940" height="300" font="body" align="center">
+    <p font="display" size="58" color="primary" line-height="1.45"><strong>محلل المتحدثين</strong></p>
+    <p font="display" size="58" color="primary" line-height="1.45"><strong>في المحاضرات العربية</strong></p>
+    <p font="body" size="26" color="secondary-text" line-height="1.6" space-before="14">من الصوت المختلط إلى تقرير حواري مصنَّف الأدوار</p>
+    <p font="caption" size="18" color="secondary-text" line-height="1.6" space-before="10">ديسمبر 2026 · مشروع بحثي تدريجي · Python</p>
+  </text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">01</text>
+</slide>

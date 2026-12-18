@@ -1,0 +1,32 @@
+<slide id="phase3_roles">
+  <background color="background"/>
+  <text x="60" y="48" width="1160" height="56" font="heading" size="34" color="primary" line-height="1.4"><strong>المرحلة 3: تصنيف الأدوار الحوارية (أستاذ مقابل طالب)</strong></text>
+  <shape type="line" x="60" y="112" width="1160" height="0" stroke="primary" stroke-width="2"/>
+  <text x="60" y="130" width="1160" height="40" font="body" size="21" color="secondary-text" line-height="1.4">التصنيف على مستوى المتحدث الكامل، لا على جملة معزولة قد تكون مشوّشة.</text>
+  <shape type="rect" x="860" y="186" width="360" height="286" fill="surface"/>
+  <shape type="rect" x="860" y="186" width="360" height="4" fill="primary"/>
+  <text x="860" y="186" width="360" height="286" font="body" padding="18" line-height="1.45">
+    <p font="data" size="22" color="primary"><strong>الخصائص الزمنية</strong></p>
+    <p size="18" color="body-text" space-before="6">نسبة زمن الحديث، متوسط طول المداخلة، وعدد الكلمات لكل مداخلة.</p>
+    <p font="code" size="15" color="secondary-text" dir="ltr" align="left" space-before="14">0.6 × ratio + 0.4 × min(1, mean/15)</p>
+  </text>
+  <shape type="rect" x="460" y="186" width="360" height="286" fill="surface"/>
+  <shape type="rect" x="460" y="186" width="360" height="4" fill="primary"/>
+  <text x="460" y="186" width="360" height="286" font="body" padding="18" line-height="1.45">
+    <p font="data" size="22" color="primary"><strong>الخصائص النصية</strong></p>
+    <p size="18" color="body-text" space-before="6">كثافة صيغ الشرح والتوجيه مقابل صيغ الاستفهام والاستيضاح.</p>
+    <p font="code" size="15" color="secondary-text" dir="ltr" align="left" space-before="14">instructional − 0.8 × inquiry</p>
+  </text>
+  <shape type="rect" x="60" y="186" width="360" height="286" fill="surface"/>
+  <shape type="rect" x="60" y="186" width="360" height="4" fill="primary"/>
+  <text x="60" y="186" width="360" height="286" font="body" padding="18" line-height="1.45">
+    <p font="data" size="22" color="primary"><strong>الدمج والقرار</strong></p>
+    <p size="18" color="body-text" space-before="6">الأعلى درجة يُسمّى أستاذًا أو محاورًا، والآخر طالبًا أو ضيفًا.</p>
+    <p font="code" size="15" color="secondary-text" dir="ltr" align="left" space-before="14">0.45 × temporal + 0.55 × text</p>
+  </text>
+  <text x="60" y="500" width="1160" height="60" font="body" size="20" color="body-text" line-height="1.5">ثلاثة أوضاع للمقارنة: <span dir="ltr">temporal_only</span> و<span dir="ltr">text_only</span> و<span dir="ltr">multimodal_fused</span>، تُقاس بـ <span dir="ltr">Accuracy</span> و<span dir="ltr">Macro-F1</span>.</text>
+  <shape type="rect" x="60" y="570" width="1160" height="80" fill="surface"/>
+  <shape type="rect" x="60" y="570" width="4" height="80" fill="accent"/>
+  <text x="80" y="570" width="1120" height="80" font="body" size="18" color="body-text" anchor="middle" line-height="1.5"><strong color="primary">حدّ منهجي:</strong> المصنّف قواعد معجمية وزمنية (heuristic) لا نموذجًا مدرَّبًا، ولم تُنشر بعد درجات Accuracy وMacro-F1 الخاصة به في المستودع.</text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">09</text>
+</slide>

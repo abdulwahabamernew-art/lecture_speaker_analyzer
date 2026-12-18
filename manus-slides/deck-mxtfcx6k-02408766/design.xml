@@ -1,0 +1,15 @@
+<design lang="ar" dir="rtl">
+  <size width="1280" height="720"></size>
+  <color name="primary" value="#1C355E"/>
+  <color name="body-text" value="#1A1F24"/>
+  <color name="secondary-text" value="#4A5568"/>
+  <color name="background" value="#F4F7F6"/>
+  <color name="surface" value="#FFFFFF"/>
+  <color name="accent" value="#D32F2F"/>
+  <font name="display" family="IBM Plex Sans Arabic" size="60"/>
+  <font name="heading" family="IBM Plex Sans Arabic" size="40"/>
+  <font name="body" family="Noto Naskh Arabic" size="24"/>
+  <font name="data" family="IBM Plex Sans Arabic" size="22"/>
+  <font name="caption" family="Noto Naskh Arabic" size="16"/>
+  <font name="code" family="JetBrains Mono" size="18"/>
+</design>

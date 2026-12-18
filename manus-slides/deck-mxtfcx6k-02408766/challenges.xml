@@ -1,0 +1,31 @@
+<slide id="challenges">
+  <background color="background"/>
+  <text x="60" y="48" width="1160" height="56" font="heading" size="36" color="primary" line-height="1.4"><strong>التحديات في تحليل المحاضرات العربية مختلطة القناة</strong></text>
+  <shape type="line" x="60" y="112" width="1160" height="0" stroke="primary" stroke-width="2"/>
+  <text x="60" y="130" width="1160" height="52" font="body" size="22" color="secondary-text" line-height="1.5">تسجيل واحد، متحدثان، وبيئة صفية حقيقية: أربعة قيود تحكم تصميم النظام.</text>
+  <image x="960" y="222" width="260" height="260" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-lecture-hall-a004cba6f47a.jpg" fit="cover"/>
+  <shape type="rect" x="960" y="222" width="260" height="4" fill="primary"/>
+  <image x="660" y="222" width="260" height="260" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-overlap-b2c67b0beba8.jpg" fit="cover"/>
+  <shape type="rect" x="660" y="222" width="260" height="4" fill="primary"/>
+  <image x="360" y="222" width="260" height="260" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-imbalance-9cd773174cfe.jpg" fit="cover"/>
+  <shape type="rect" x="360" y="222" width="260" height="4" fill="primary"/>
+  <image x="60" y="222" width="260" height="260" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/challenge-privacy-ab42dab26ed5.jpg" fit="cover"/>
+  <shape type="rect" x="60" y="222" width="260" height="4" fill="primary"/>
+  <text x="960" y="500" width="260" height="120" font="body" align="right">
+    <p font="data" size="22" color="primary" line-height="1.4"><strong>لهجات متعددة</strong></p>
+    <p size="19" color="body-text" line-height="1.45" space-before="4">فصحى ولهجات محلية في التسجيل نفسه.</p>
+  </text>
+  <text x="660" y="500" width="260" height="120" font="body" align="right">
+    <p font="data" size="22" color="primary" line-height="1.4"><strong>تداخل كلامي</strong></p>
+    <p size="19" color="body-text" line-height="1.45" space-before="4">متحدثان يتكلمان في اللحظة نفسها.</p>
+  </text>
+  <text x="360" y="500" width="260" height="120" font="body" align="right">
+    <p font="data" size="22" color="primary" line-height="1.4"><strong>اختلال زمني</strong></p>
+    <p size="19" color="body-text" line-height="1.45" space-before="4">أستاذ يتحدث 85% وطالب 15%.</p>
+  </text>
+  <text x="60" y="500" width="260" height="120" font="body" align="right">
+    <p font="data" size="22" color="primary" line-height="1.4"><strong>قيود الخصوصية</strong></p>
+    <p size="19" color="body-text" line-height="1.45" space-before="4">لا تُرفع التسجيلات الخام إلى GitHub.</p>
+  </text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">02</text>
+</slide>

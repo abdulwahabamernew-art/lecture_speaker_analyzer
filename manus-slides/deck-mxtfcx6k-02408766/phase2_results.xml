@@ -1,0 +1,30 @@
+<slide id="phase2_results">
+  <background color="background"/>
+  <text x="60" y="48" width="1160" height="56" font="heading" size="34" color="primary" line-height="1.4"><strong>تحسّن دقة التعرف (WER) وأثر التطبيع العربي</strong></text>
+  <shape type="line" x="60" y="112" width="1160" height="0" stroke="primary" stroke-width="2"/>
+  <text x="60" y="146" width="560" height="44" font="data" size="20" color="secondary-text" line-height="1.4">نسبة خطأ الكلمات قبل التطبيع وبعده</text>
+  <chart type="column" x="60" y="196" width="560" height="330" font="data" text-size="18" color="secondary-text,accent" categories="WER خام,WER بعد التطبيع" legend="none" data-labels="true" y-min="0" y-max="100" y-title="WER (%)" gridlines="h" gridline-color="#D9E0E2" gap-width="220">
+    <series name="WER" values="74.7,65.6" label-expr="{value:.1f}%"/>
+  </chart>
+  <shape type="rect" x="660" y="196" width="560" height="88" fill="surface"/>
+  <shape type="rect" x="660" y="196" width="4" height="88" fill="accent"/>
+  <text x="680" y="196" width="540" height="88" font="body" anchor="middle" line-height="1.45">
+    <p font="data" size="34" color="accent"><strong>65.6%</strong></p>
+    <p font="data" size="17" color="secondary-text">WER بعد التطبيع، مقابل 74.7% قبله</p>
+  </text>
+  <shape type="rect" x="660" y="298" width="560" height="88" fill="surface"/>
+  <shape type="rect" x="660" y="298" width="4" height="88" fill="primary"/>
+  <text x="680" y="298" width="540" height="88" font="body" anchor="middle" line-height="1.45">
+    <p font="data" size="34" color="primary"><strong>64.4%</strong></p>
+    <p font="data" size="17" color="secondary-text">cpWER — النص منسوبًا إلى المتحدث</p>
+  </text>
+  <shape type="rect" x="660" y="400" width="560" height="88" fill="surface"/>
+  <shape type="rect" x="660" y="400" width="4" height="88" fill="primary"/>
+  <text x="680" y="400" width="540" height="88" font="body" anchor="middle" line-height="1.45">
+    <p font="data" size="32" color="primary"><strong><span dir="ltr">16.3–16.8%</span></strong></p>
+    <p font="data" size="17" color="secondary-text">DER لكلا النظامين مع تقدير صحيح K = 2</p>
+  </text>
+  <text x="660" y="510" width="560" height="120" font="body" size="19" color="body-text" line-height="1.5"><strong color="primary">قراءة نقدية:</strong> تطابق cpWER مع WER يعني أن الإسناد لم يضف خطأً كبيرًا، لكن cpWER يسمح بأفضل تبديل لهويات المتحدثين، فلا يكفي وحده كبرهان على صحة الإسناد.</text>
+  <text x="60" y="560" width="560" height="80" font="caption" size="16" color="secondary-text" line-height="1.5">التطبيع ليس محايدًا: توحيد الألف والأرقام يخفّض WER لأسباب اصطلاحية، لذا يجب إعلان سياسة التطبيع مع كل رقم.</text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">08</text>
+</slide>

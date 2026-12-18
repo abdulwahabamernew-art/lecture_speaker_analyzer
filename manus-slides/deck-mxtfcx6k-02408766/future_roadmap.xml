@@ -1,0 +1,25 @@
+<slide id="future_roadmap">
+  <background color="background"/>
+  <text x="60" y="36" width="1160" height="56" font="heading" size="34" color="primary" line-height="1.4"><strong>القيود الحالية والآفاق المستقبلية</strong></text>
+  <text x="60" y="96" width="1160" height="40" font="body" size="21" color="secondary-text" line-height="1.4">ما لا يغطيه النظام اليوم، وما الخطوة التالية في كل اتجاه.</text>
+  <shape type="rect" x="860" y="150" width="360" height="110" fill="surface"/>
+  <shape type="rect" x="860" y="150" width="360" height="4" fill="primary"/>
+  <text x="860" y="150" width="360" height="110" font="body" padding="12 16" line-height="1.4">
+    <p font="data" size="20" color="primary"><strong>التوسع إلى <span dir="ltr">K &gt; 2</span></strong></p>
+    <p size="17" color="body-text" space-before="2">قاعات متعددة الطلاب، وتقدير عدد المتحدثين تلقائيًا.</p>
+  </text>
+  <shape type="rect" x="460" y="150" width="360" height="110" fill="surface"/>
+  <shape type="rect" x="460" y="150" width="360" height="4" fill="primary"/>
+  <text x="460" y="150" width="360" height="110" font="body" padding="12 16" line-height="1.4">
+    <p font="data" size="20" color="primary"><strong>التداخل الكثيف</strong></p>
+    <p size="17" color="body-text" space-before="2">التصويت الحالي يختار متحدثًا واحدًا لكل <span dir="ltr">50 ms</span>، فلا يمثل التزامن.</p>
+  </text>
+  <shape type="rect" x="60" y="150" width="360" height="110" fill="surface"/>
+  <shape type="rect" x="60" y="150" width="360" height="4" fill="primary"/>
+  <text x="60" y="150" width="360" height="110" font="body" padding="12 16" line-height="1.4">
+    <p font="data" size="20" color="primary"><strong>اللهجات والبيانات</strong></p>
+    <p size="17" color="body-text" space-before="2">ضبط دقيق للهجات، وتقييم على بيانات واقعية مستقلة.</p>
+  </text>
+  <image x="0" y="280" width="1280" height="440" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/future-hall-c3ede3618c88.jpg" fit="cover"/>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">11</text>
+</slide>

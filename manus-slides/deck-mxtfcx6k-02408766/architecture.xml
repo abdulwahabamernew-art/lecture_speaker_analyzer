@@ -1,0 +1,72 @@
+<slide id="architecture">
+  <background color="background"/>
+  <text x="60" y="48" width="1160" height="56" font="heading" size="36" color="primary" line-height="1.4"><strong>المعمارية العامة للنظام (End-to-End Pipeline)</strong></text>
+  <shape type="line" x="60" y="112" width="1160" height="0" stroke="primary" stroke-width="2"/>
+  <shape type="rect" x="960" y="160" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="960" y="160" width="260" height="4" fill="primary"/>
+  <text x="960" y="160" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 1</p>
+    <p size="22" color="primary" line-height="1.4"><strong>المعالجة الأولية</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2"><span dir="ltr">16 kHz · Mono</span></p>
+  </text>
+  <shape type="rect" x="660" y="160" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="660" y="160" width="260" height="4" fill="primary"/>
+  <text x="660" y="160" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 2</p>
+    <p size="22" color="primary" line-height="1.4"><strong>كشف النشاط الصوتي</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2">Silero VAD</p>
+  </text>
+  <shape type="rect" x="360" y="160" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="360" y="160" width="260" height="4" fill="primary"/>
+  <text x="360" y="160" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 3</p>
+    <p size="22" color="primary" line-height="1.4"><strong>نوافذ منزلقة</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2"><span dir="ltr">1.5 s</span> بخطوة <span dir="ltr">0.5 s</span></p>
+  </text>
+  <shape type="rect" x="60" y="160" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="60" y="160" width="260" height="4" fill="primary"/>
+  <text x="60" y="160" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 4</p>
+    <p size="22" color="primary" line-height="1.4"><strong>البصمة الصوتية</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2"><span dir="ltr">ECAPA-TDNN · 192-d</span></p>
+  </text>
+  <shape type="line" x="920" y="225" width="40" height="0" stroke="primary" stroke-width="2" arrow-end="arrow" rotation="180"/>
+  <shape type="line" x="620" y="225" width="40" height="0" stroke="primary" stroke-width="2" arrow-end="arrow" rotation="180"/>
+  <shape type="line" x="320" y="225" width="40" height="0" stroke="primary" stroke-width="2" arrow-end="arrow" rotation="180"/>
+  <shape type="line" x="190" y="290" width="0" height="40" stroke="primary" stroke-width="2"/>
+  <shape type="line" x="190" y="330" width="900" height="0" stroke="primary" stroke-width="2"/>
+  <shape type="line" x="1090" y="330" width="0" height="40" stroke="primary" stroke-width="2" arrow-end="arrow"/>
+  <shape type="rect" x="960" y="370" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="960" y="370" width="260" height="4" fill="primary"/>
+  <text x="960" y="370" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 5</p>
+    <p size="22" color="primary" line-height="1.4"><strong>تجميع المتحدثين</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2">AHC / Spectral + Eigengap</p>
+  </text>
+  <shape type="rect" x="660" y="370" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="660" y="370" width="260" height="4" fill="primary"/>
+  <text x="660" y="370" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 6</p>
+    <p size="22" color="primary" line-height="1.4"><strong>التفريغ العربي</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2">Faster-Whisper · word timestamps</p>
+  </text>
+  <shape type="rect" x="360" y="370" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="360" y="370" width="260" height="4" fill="primary"/>
+  <text x="360" y="370" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 7</p>
+    <p size="22" color="primary" line-height="1.4"><strong>الربط الزمني</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2">الكلمة ← أكبر تقاطع</p>
+  </text>
+  <shape type="rect" x="60" y="370" width="260" height="130" fill="surface"/>
+  <shape type="rect" x="60" y="370" width="260" height="4" fill="primary"/>
+  <text x="60" y="370" width="260" height="130" font="body" padding="14 16" align="right">
+    <p font="data" size="16" color="secondary-text" line-height="1.4">المرحلة 8</p>
+    <p size="22" color="primary" line-height="1.4"><strong>الأدوار والتقرير</strong></p>
+    <p font="caption" size="16" color="secondary-text" line-height="1.4" space-before="2">Roles + Analysis</p>
+  </text>
+  <shape type="line" x="920" y="435" width="40" height="0" stroke="primary" stroke-width="2" arrow-end="arrow" rotation="180"/>
+  <shape type="line" x="620" y="435" width="40" height="0" stroke="primary" stroke-width="2" arrow-end="arrow" rotation="180"/>
+  <shape type="line" x="320" y="435" width="40" height="0" stroke="primary" stroke-width="2" arrow-end="arrow" rotation="180"/>
+  <text x="60" y="530" width="1160" height="60" font="body" size="20" color="secondary-text" line-height="1.5">كل مرحلة تُنتج مخرجًا وسيطًا قابلًا للفحص: <span dir="ltr">RTTM</span> و<span dir="ltr">JSON</span> و<span dir="ltr">Markdown</span>، ما يسمح بتقييم كل خطوة على حدة بدل تقييم الصندوق الأسود.</text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">03</text>
+</slide>

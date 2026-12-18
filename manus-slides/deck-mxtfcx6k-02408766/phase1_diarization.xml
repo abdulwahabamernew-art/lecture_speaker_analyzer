@@ -1,0 +1,25 @@
+<slide id="phase1_diarization">
+  <background color="background"/>
+  <text x="60" y="48" width="1160" height="56" font="heading" size="34" color="primary" line-height="1.4"><strong>المرحلة 1: تجزئة المتحدثين (Speaker Diarization)</strong></text>
+  <shape type="line" x="60" y="112" width="1160" height="0" stroke="primary" stroke-width="2"/>
+  <image x="880" y="150" width="340" height="510" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/diarization-spectrogram-bd8bd343f115.jpg" fit="cover"/>
+  <text x="60" y="150" width="780" height="400" font="body" line-height="1.5">
+    <p font="data" size="18" color="secondary-text" line-height="1.4">خط الأساس الجاهز</p>
+    <p size="21" space-before="2"><strong color="primary">pyannote community-1</strong> — نظام مدرَّب جاهز، يتطلب <span dir="ltr">HF_TOKEN</span>، ويُستخدم مرجعًا للمقارنة.</p>
+    <p font="data" size="18" color="secondary-text" line-height="1.4" space-before="16">المسار التعليمي المبني يدويًا</p>
+    <ul bullet="▪">
+      <li size="21" space-before="2">Silero VAD لكشف فترات الكلام</li>
+      <li size="21">نوافذ <span dir="ltr">1.5 s</span> بخطوة <span dir="ltr">0.5 s</span></li>
+      <li size="21">ECAPA-TDNN إلى متجه <span dir="ltr">192-d</span> مع تطبيع L2</li>
+      <li size="21">تشابه جيبي ثم AHC (عتبة <span dir="ltr">0.65</span>) أو Spectral + Eigengap</li>
+    </ul>
+    <p size="21" space-before="14">التقييم بـ <span dir="ltr">DER</span> و<span dir="ltr">JER</span>، وعدد المتحدثين المقدَّر <span dir="ltr">K̂</span> مقابل <span dir="ltr">K = 2</span>.</p>
+  </text>
+  <shape type="rect" x="60" y="556" width="780" height="104" fill="surface"/>
+  <shape type="rect" x="60" y="556" width="4" height="104" fill="primary"/>
+  <text x="76" y="556" width="748" height="104" font="code" size="17" color="body-text" align="left" anchor="middle" line-height="1.6">
+    <p dir="ltr">S(i,j) = e_i^T e_j / (||e_i|| ||e_j||)</p>
+    <p dir="ltr">L = I − D^(−1/2) A D^(−1/2)</p>
+  </text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">05</text>
+</slide>

@@ -27,6 +27,10 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
+# ملفات عمل أدوات Manus (نتائج مؤقتة، ليست جزءًا من المشروع)
+.manus/
+manus-slides/*/.manus-slides-cursor.json
+
 # أسرار الوصول
 .env
 *.token

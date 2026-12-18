@@ -1,0 +1,16 @@
+<slide id="phase2_asr_align">
+  <background color="background"/>
+  <image x="800" y="0" width="480" height="720" src="M:/Workspace/lecture_speaker_analyzer/manus-slides/deck-mxtfcx6k-02408766/assets/generated/asr-alignment-cf8fd6f22ede.jpg" fit="cover"/>
+  <text x="60" y="48" width="680" height="100" font="heading" size="32" color="primary" line-height="1.4"><strong>المرحلة 2: التفريغ العربي والربط الزمني (ASR &amp; Alignment)</strong></text>
+  <shape type="line" x="60" y="160" width="680" height="0" stroke="primary" stroke-width="2"/>
+  <text x="60" y="180" width="680" height="360" font="body" line-height="1.5">
+    <p size="20"><strong color="primary">التفريغ بتوقيت الكلمات</strong> — <span dir="ltr">Faster-Whisper large-v3-turbo</span> مع <span dir="ltr">word_timestamps</span>، و<span dir="ltr">beam = 5</span>، و<span dir="ltr">float16</span> على GPU و<span dir="ltr">int8</span> على CPU.</p>
+    <p size="20" space-before="12"><strong color="primary">تطبيع النص العربي</strong> — إزالة التشكيل والتطويل والترقيم، وتوحيد الألف (أ إ آ ← ا)، وتوحيد الأرقام.</p>
+    <p size="20" space-before="12"><strong color="primary">الربط الزمني</strong> — الكلمة تُنسب إلى أكبر تقاطع مع مقاطع المتحدثين، ثم إلى أقرب مقطع خلال <span dir="ltr">0.5 s</span>، وإلا تُوسم <span dir="ltr">UNKNOWN</span>.</p>
+    <p size="20" space-before="12"><strong color="primary">دمج المداخلات</strong> — كلمات المتحدث نفسه تُدمج في دور واحد إذا كان الفاصل <span dir="ltr">≤ 1.2 s</span>.</p>
+  </text>
+  <shape type="rect" x="60" y="556" width="680" height="76" fill="surface"/>
+  <text x="60" y="556" width="680" height="76" font="data" size="20" color="primary" align="center" anchor="middle"><p><strong>WER · CER · cpWER</strong></p></text>
+  <text x="60" y="644" width="680" height="40" font="caption" size="16" color="secondary-text" line-height="1.4">ثلاثة مقاييس: دقة النص وحدها، وعلى مستوى الحرف، ثم دقة النص منسوبًا إلى المتحدث.</text>
+  <text x="60" y="672" width="80" height="28" font="caption" size="16" color="secondary-text" align="left">07</text>
+</slide>
