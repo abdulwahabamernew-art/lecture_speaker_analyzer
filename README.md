@@ -1,6 +1,45 @@
 # محلل المتحدثين في المحاضرات
 
-مشروع بحثي تدريجي لتحليل تسجيل صوتي عربي مختلط يحتوي على متحدثين، وتحديد فترات كلام كل متحدث، ثم تصنيف الدور الحواري إلى أستاذ أو طالب، وإخراج تقرير حواري قابل للقراءة.
+<p align="center">
+  <img src="docs/images/project-cover.jpg" alt="موجات صوتية ترمز إلى تحليل المحاضرات العربية" width="100%">
+</p>
+
+<div dir="rtl" align="center">
+<p><strong>مسار بحثي مفتوح لتحويل المحاضرة العربية من صوت خام إلى حوار مفرّغ ومنسوب للمتحدثين وقابل للتحليل.</strong></p>
+<p>
+  <a href="docs/presentation/arabic_lecture_speaker_analyzer.pptx">العرض التقديمي</a> ·
+  <a href="docs/architecture.mmd">مخطط المعمارية</a> ·
+  <a href="docs/results_summary.md">ملخص النتائج والتحفظات</a> ·
+  <a href="docs/educational_guide.md">الدليل التعليمي</a>
+</p>
+</div>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/speaker-diarization.jpg" alt="تصوير توضيحي لتحليل الطيف الصوتي وتجزئة المتحدثين" width="190"><br><strong>تجزئة المتحدثين</strong></td>
+    <td align="center" width="33%"><img src="docs/images/arabic-transcription.jpg" alt="تصوير توضيحي للتفريغ العربي وربط الكلمات" width="190"><br><strong>التفريغ والربط الزمني</strong></td>
+    <td align="center" width="33%"><img src="docs/images/dialogue-analysis.jpg" alt="تصوير توضيحي لتقرير تحليل الحوار" width="190"><br><strong>تحليل الحوار والتقرير</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub>الصور أعلاه توضيحية للمراحل، وليست لقطات شاشة من تشغيل البرنامج أو من نتائج القياس.</sub></p>
+
+---
+
+> **ملخص سريع:** يدعم النطاق الحالي تسجيلًا عربيًا مختلطًا بمتحدثين اثنين، ويجمع بين تجزئة المتحدثين، والتفريغ العربي، وربط الكلمات، وتصنيف أولي للأدوار. [ابدأ بالتثبيت والتشغيل](#التثبيت) · [راجع القيود والمنهجية](docs/results_summary.md).
+
+## مسار المعالجة
+
+```mermaid
+flowchart LR
+    A["صوت عربي مختلط"] --> B["VAD + نوافذ صوتية"]
+    B --> C["ECAPA-TDNN + تجميع"]
+    A --> D["Faster-Whisper"]
+    C --> E["ربط الكلمات بالمتحدث"]
+    D --> E
+    E --> F["تحليل الحوار والأدوار"]
+    F --> G["RTTM · JSON · Markdown"]
+```
 
 ## نطاق النسخة الأولى
 
@@ -22,7 +61,8 @@
 - `tests/`: الاختبارات الوحدوية للمراحل الأربع.
 - `experiments/`: إعدادات وتجارب المقارنة.
 - `results/`: النتائج والتقارير الصغيرة.
-- `docs/`: التوثيق والقرارات البحثية ([خطة المرحلة 1](docs/phase1_diarization_plan.md)، [خطة المرحلة 2](docs/phase2_asr_plan.md)، [خطة المرحلة 3](docs/phase3_roles_plan.md)، [الدليل التعليمي](docs/educational_guide.md)، [ملخص النتائج](docs/results_summary.md)).
+- `docs/`: التوثيق البحثي ([مخطط المعمارية](docs/architecture.mmd)، [خطط المراحل](docs/phase1_diarization_plan.md)، [الدليل التعليمي](docs/educational_guide.md)، [ملخص النتائج](docs/results_summary.md)).
+- `docs/images/`: صور واجهة المستودع والرسومات التوضيحية لمراحل النظام.
 - `docs/presentation/`: نسخة العرض التقديمي الجاهزة للتحرير.
 - `manus-slides/`: المصدر القابل للتعديل للعرض (ملفات `XML` لكل شريحة).
 - `models/`: النماذج أو ملفاتها المرجعية عند الحاجة.

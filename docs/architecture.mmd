@@ -1,0 +1,8 @@
+flowchart LR
+    A["تسجيل عربي<br/>16 kHz · Mono WAV"] --> B["تجهيز الصوت<br/>VAD + نوافذ زمنية"]
+    B --> C["تجزئة المتحدثين<br/>ECAPA-TDNN + AHC / Spectral"]
+    A --> D["التفريغ العربي<br/>Faster-Whisper"]
+    C --> E["ربط الكلمات بالمتحدث<br/>Word-to-speaker alignment"]
+    D --> E
+    E --> F["تحليل الحوار والأدوار<br/>مشاركة · أسئلة · شرح"]
+    F --> G["المخرجات<br/>RTTM · JSON · Markdown"]
