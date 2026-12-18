@@ -134,6 +134,20 @@ def turns_to_speaker_text(turns: Iterable[DialogueTurn]) -> Dict[str, str]:
     return {spk: " ".join(texts) for spk, texts in grouped.items()}
 
 
+def _load_wav_float32_mono(wav_path: str | Path) -> np.ndarray:
+    """Load a 16-bit PCM WAV file into a 1D float32 array in [-1.0, 1.0]."""
+    import wave
+    import numpy as np
+
+    with wave.open(str(wav_path), "rb") as wf:
+        n_channels = wf.getnchannels()
+        frames = wf.readframes(wf.getnframes())
+    arr = np.frombuffer(frames, dtype=np.int16).astype(np.float32) / 32768.0
+    if n_channels > 1:
+        arr = arr.reshape(-1, n_channels).mean(axis=1)
+    return arr
+
+
 def transcribe_faster_whisper(
     wav_path: str | Path,
     model_size: str = "large-v3-turbo",
@@ -148,9 +162,11 @@ def transcribe_faster_whisper(
     run_device = device or ("cuda" if torch.cuda.is_available() else "cpu")
     compute_type = "float16" if run_device == "cuda" else "int8"
 
+    # Pass a float32 numpy array directly to bypass PyAV decode_audio version mismatches
+    audio_arr = _load_wav_float32_mono(wav_path)
     model = WhisperModel(model_size, device=run_device, compute_type=compute_type)
     segments, _ = model.transcribe(
-        str(wav_path),
+        audio_arr,
         language=language,
         beam_size=beam_size,
         word_timestamps=True,
