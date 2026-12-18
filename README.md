@@ -31,9 +31,10 @@
 - **دفتر Colab:** [`notebooks/phase1_diarization_colab.ipynb`](notebooks/phase1_diarization_colab.ipynb)
 - **أبرز نتيجة أولية:** حقق `edu_spectral` نسبة خلط متحدثين `0.00%–2.02%` في `S1` و`S2` و`S4` مع تقدير صحيح `K=2`، بينما كشف `S3_imbalanced` و`AHC` أثر اختلال الزمن وضبط عتبة التجميع.
 
-### المرحلة ٢: التفريغ العربي وربط الكلمات بالمتحدث (`ASR + Alignment`) — جاهزة للتشغيل على Colab
+### المرحلة ٢: التفريغ العربي وربط الكلمات بالمتحدث (`ASR + Alignment`) — مكتملة ومختبرة على Colab
 - **الوحدات:** `src/arabic_norm.py` (تطبيع النص العربي وحساب `WER` و`CER` و`cpWER`)، `src/asr_align.py` (`Faster-Whisper` بتوقيت الكلمات + الربط الزمني + تصدير `JSON` و`Markdown`).
 - **دفتر Colab:** [`notebooks/phase2_asr_colab.ipynb`](notebooks/phase2_asr_colab.ipynb) (يستخدم بيانات عربية مفتوحة عبر البث المباشر من Hugging Face).
+- **أبرز نتيجة أولية:** حقق كل من `pyannote_excl` و`edu_spectral` تقديراً صحيحاً `k_pred = 2` (`DER ≈ 16.3%–16.8%`)، وانخفض `WER` بالتطبيع العربي من `74.7%` إلى `65.6%`، مع تطابق `cpWER` (`64.4%`) مع `WER` مما يؤكد دقة ربط الكلمات بالمتحدث الصحيح.
 
 ## التحقق المحلي
 لتشغيل الاختبارات الوحدوية محلياً دون الحاجة إلى GPU أو إنترنت:
